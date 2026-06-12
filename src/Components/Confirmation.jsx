@@ -20,8 +20,8 @@ export default function Confirmation({ dateData, next }) {
 
         {
           name: dateData.name,
+          phone: dateData.phone,
           time: dateData.time,
-
           foods: dateData.foods.join(", "),
         },
 

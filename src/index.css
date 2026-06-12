@@ -54,3 +54,68 @@ button {
   opacity: 0.4;
   pointer-events: none;
 }
+
+.inputWrapper {
+  position: relative;
+
+  width: 100%;
+
+  margin: 25px 0;
+}
+
+.inputIcon {
+  position: absolute;
+
+  left: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  font-size: 20px;
+
+  z-index: 2;
+}
+
+.phoneInput {
+  padding-left: 55px;
+}
+
+.phoneInput {
+  width: 100%;
+
+  padding: 18px 24px;
+
+  margin: 25px 0;
+
+  border: 2px solid rgba(255, 182, 193, 0.4);
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  backdrop-filter: blur(12px);
+
+  font-size: 18px;
+
+  color: #444;
+
+  outline: none;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.08);
+}
+.phoneInput:focus {
+  border-color: #ff69b4;
+
+  background: white;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 30px rgba(255, 105, 180, 0.2);
+}
+.phoneInput::placeholder {
+  color: #d48bab;
+  font-weight: 500;
+}

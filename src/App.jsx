@@ -8,12 +8,14 @@ import TimePicker from "./Components/TimePicker";
 import FoodSelector from "./Components/FoodSelector";
 import Confirmation from "./Components/Confirmation";
 import HeartCursor from "./Components/HeartCursor";
+import PhoneForm from "./Components/PhoneForm";
 import "./App.css";
 function App() {
   const [step, setStep] = useState(1);
 
   const [dateData, setDateData] = useState({
     name: "",
+    phone: "",
     time: "",
     foods: [],
   });
@@ -44,9 +46,18 @@ function App() {
       )}
 
       {step === 5 && (
-        <Confirmation dateData={dateData} next={() => setStep(6)} />
+        <PhoneForm
+          next={() => setStep(6)}
+          dateData={dateData}
+          setDateData={setDateData}
+        />
       )}
-      {step === 6 && <Success />}
+
+      {step === 6 && (
+        <Confirmation dateData={dateData} next={() => setStep(7)} />
+      )}
+
+      {step === 7 && <Success />}
     </div>
   );
 }
